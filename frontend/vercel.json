@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/sample-ask.js": {
+      "maxDuration": 30
+    }
+  }
+}

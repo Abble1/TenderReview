@@ -1,0 +1,2218 @@
+[
+  {
+    "id": "demo",
+    "name": "Well 1 Upgrades",
+    "reference": "M20051",
+    "created_at": "Sample",
+    "updated_at": "Sample",
+    "sample": true,
+    "mode": "rules",
+    "documents": [
+      {
+        "id": "rfp",
+        "filename": "RFP.pdf",
+        "page_count": 566,
+        "addendum": null,
+        "kind": "Tender document",
+        "source_url": "https://www.shelburne.ca/media/biplqoxw/m20051_shelburne-well1-rfp_final_2025-12-10.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_02",
+        "filename": "Addendum_02.pdf",
+        "page_count": 5,
+        "addendum": 2,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/dejfwyb2/m20051_add2_final_2025-01-07.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_03",
+        "filename": "Addendum_03.pdf",
+        "page_count": 2,
+        "addendum": 3,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/mrpmgqpq/m20051_add3_final_2025-01-09.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "drawings",
+        "filename": "Drawings.pdf",
+        "page_count": 34,
+        "addendum": null,
+        "kind": "Drawings",
+        "source_url": "https://www.shelburne.ca/media/dinhh5tw/m20051_tos_drawings_ift_final_2025-12-09.pdf",
+        "unreadable_pages": 0
+      }
+    ],
+    "findings": [
+      {
+        "id": "fb691741017b45bd67f0",
+        "category": "deadline",
+        "title": "Electronic bid deadline",
+        "summary": "Latest identified date: 2026-01-29 at 2:00:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 1,
+            "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "electronic_bid_deadline",
+        "current": "2026-01-29",
+        "history": [
+          {
+            "date": "2026-01-29",
+            "time": "2:00:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 1,
+              "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "aa49e9bf41852f56bb9da1f08e30fdbf626f4d49f435a8e2efcd8836c29e0e7a",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "fef8e55c3a3d5013f3a6",
+        "category": "deadline",
+        "title": "Hard-copy pricing deadline",
+        "summary": "Latest identified date: 2026-02-02 at 5:00 pm. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 9,
+            "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "hard_copy_pricing_deadline",
+        "current": "2026-02-02",
+        "history": [
+          {
+            "date": "2026-02-02",
+            "time": "5:00 pm",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 9,
+              "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+            }
+          }
+        ],
+        "fingerprint": "ce36db048d70054d5bffe759361c5c6e2f97e89592dd42d32ef1f304e2356946",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "4a4c974ea9eac29c3ad4",
+        "category": "deadline",
+        "title": "Question deadline",
+        "summary": "Latest identified date: 2026-01-22 at 5:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 8,
+            "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "question_deadline",
+        "current": "2026-01-22",
+        "history": [
+          {
+            "date": "2026-01-22",
+            "time": "5:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 8,
+              "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "38b568cbed7907787bea23f9947ff16d0a8f84268423b50dc5b938b45a075702",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "35ab474b3f7ce5d9e0e0",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "fingerprint": "6277debec70a083cd021d3776eef606ee6dbb7afc590363dbb841c3a722d6656",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f758f660d13c8a52afd0",
+        "category": "coverage",
+        "title": "Addendum numbering gap",
+        "summary": "No supplied document is labeled addendum 1. Confirm the package with its issuer; existence and contents are unverified.",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "ADDENDUM No. 2 Date: January 7, 2026 Project No: M20051 Project Name: Request for Proposal: Town of Shelburne, Well 1 Upgrades To: All Bidders This Addendum consists of 5 pages tot"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "addendum_gap",
+        "fingerprint": "0f13f32996965c9aa0827471948d0f955bf68f9a63f5e98f1c59a30da068a20f",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "bd2d88471c96e27fff3e",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer.",
+        "evidence": [
+          {
+            "document": "addendum_03",
+            "page": 2,
+            "quote": "Question 1: What are the working hours in Shelburne? Response 1: Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "2e77737f024690c26c4a9291738bddaf7a96f5563dabe85535f184d57550e03d",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      }
+    ],
+    "archived": [],
+    "events": [
+      {
+        "id": "9b5ce49c920d415e94a1673b500a5048",
+        "kind": "new",
+        "title": "Electronic bid deadline",
+        "at": "Sample",
+        "finding_id": "fb691741017b45bd67f0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "81875a3a26d34b5bbae98ed97d7bf649",
+        "kind": "new",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d114f674c97d4356988aec99d5fc245b",
+        "kind": "new",
+        "title": "Question deadline",
+        "at": "Sample",
+        "finding_id": "4a4c974ea9eac29c3ad4",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bc2965f0d5684183980d411cbcffea4c",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "35ab474b3f7ce5d9e0e0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d446ba77b82d4418ba653635be7cd35e",
+        "kind": "new",
+        "title": "Addendum numbering gap",
+        "at": "Sample",
+        "finding_id": "f758f660d13c8a52afd0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "9c8693591a9c42bb87aef2338d6ccbde",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "bd2d88471c96e27fff3e",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "49ab0c06a2a54c6289d21f8d0e0518dd",
+        "kind": "uploaded",
+        "title": "Drawings.pdf",
+        "at": "Sample",
+        "document_id": "drawings"
+      },
+      {
+        "id": "f53b8f5722d34a1190845dab2516462e",
+        "kind": "uploaded",
+        "title": "Addendum_03.pdf",
+        "at": "Sample",
+        "document_id": "addendum_03"
+      },
+      {
+        "id": "cfbf0d90432e46b284a93557d356b070",
+        "kind": "uploaded",
+        "title": "Addendum_02.pdf",
+        "at": "Sample",
+        "document_id": "addendum_02"
+      },
+      {
+        "id": "dcf314fac9e446a3a0be57469111fc3a",
+        "kind": "uploaded",
+        "title": "RFP.pdf",
+        "at": "Sample",
+        "document_id": "rfp"
+      },
+      {
+        "id": "c903eb84e7c746b0b9ac7b962a8cd1a2",
+        "kind": "created",
+        "title": "Well 1 Upgrades",
+        "at": "Sample"
+      }
+    ],
+    "metrics": {
+      "documents": 4,
+      "pages": 607,
+      "findings": 6,
+      "text_pages": 607,
+      "analysis_seconds": 0.065
+    },
+    "llm": null,
+    "stage": 0
+  },
+  {
+    "id": "demo",
+    "name": "Well 1 Upgrades",
+    "reference": "M20051",
+    "created_at": "Sample",
+    "updated_at": "Sample",
+    "sample": true,
+    "mode": "rules",
+    "documents": [
+      {
+        "id": "rfp",
+        "filename": "RFP.pdf",
+        "page_count": 566,
+        "addendum": null,
+        "kind": "Tender document",
+        "source_url": "https://www.shelburne.ca/media/biplqoxw/m20051_shelburne-well1-rfp_final_2025-12-10.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_02",
+        "filename": "Addendum_02.pdf",
+        "page_count": 5,
+        "addendum": 2,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/dejfwyb2/m20051_add2_final_2025-01-07.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_03",
+        "filename": "Addendum_03.pdf",
+        "page_count": 2,
+        "addendum": 3,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/mrpmgqpq/m20051_add3_final_2025-01-09.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_04",
+        "filename": "Addendum_04.pdf",
+        "page_count": 14,
+        "addendum": 4,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/lknhypak/m20051_add4_final_2026-01-20.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "drawings",
+        "filename": "Drawings.pdf",
+        "page_count": 34,
+        "addendum": null,
+        "kind": "Drawings",
+        "source_url": "https://www.shelburne.ca/media/dinhh5tw/m20051_tos_drawings_ift_final_2025-12-09.pdf",
+        "unreadable_pages": 0
+      }
+    ],
+    "findings": [
+      {
+        "id": "fb691741017b45bd67f0",
+        "category": "deadline",
+        "title": "Electronic bid deadline",
+        "summary": "Latest identified date: 2026-02-12 at 2:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 1,
+            "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "Closing Date has been extended until: Thursday, February 12, 2026 at 2:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "electronic_bid_deadline",
+        "current": "2026-02-12",
+        "history": [
+          {
+            "date": "2026-01-29",
+            "time": "2:00:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 1,
+              "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+            }
+          },
+          {
+            "date": "2026-02-12",
+            "time": "2:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "Closing Date has been extended until: Thursday, February 12, 2026 at 2:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "d007f5623bb8292a993c0a86a0395b7e0fec3deabe59c0fc868af50737f42f64",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "fef8e55c3a3d5013f3a6",
+        "category": "deadline",
+        "title": "Hard-copy pricing deadline",
+        "summary": "Latest identified date: 2026-02-16 at 5:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 9,
+            "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "hard copy submissions within two (2) business days (48 hours) to S. Burnett & Associates Limited’s office by Monday, February 16, 2026 before 5:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "hard_copy_pricing_deadline",
+        "current": "2026-02-16",
+        "history": [
+          {
+            "date": "2026-02-02",
+            "time": "5:00 pm",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 9,
+              "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+            }
+          },
+          {
+            "date": "2026-02-16",
+            "time": "5:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "hard copy submissions within two (2) business days (48 hours) to S. Burnett & Associates Limited’s office by Monday, February 16, 2026 before 5:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "c8dfce501cbe56e70c169fcb096133cb5955aa24fbcd11bce8025d09051dfb0e",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "4a4c974ea9eac29c3ad4",
+        "category": "deadline",
+        "title": "Question deadline",
+        "summary": "Latest identified date: 2026-02-05 at 5:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 8,
+            "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "Question Period has been extended to Thursday, February 5, 2026 at 5:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "question_deadline",
+        "current": "2026-02-05",
+        "history": [
+          {
+            "date": "2026-01-22",
+            "time": "5:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 8,
+              "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+            }
+          },
+          {
+            "date": "2026-02-05",
+            "time": "5:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "Question Period has been extended to Thursday, February 5, 2026 at 5:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "d48e859fb4a4f9c6d91bd460c4e18de94b836a03ee58040f4fc8388fa5024636",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "0e2551d3700031101d7b",
+        "category": "deadline",
+        "title": "Substantial completion date",
+        "summary": "Latest identified date: 2026-08-31. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "substantial completion date of July 31, 2026"
+          },
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Substantial Completion date will be extended to August 31, 2026"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "substantial_completion",
+        "current": "2026-08-31",
+        "history": [
+          {
+            "date": "2026-07-31",
+            "time": "",
+            "version": 0,
+            "source": {
+              "document": "addendum_04",
+              "page": 2,
+              "quote": "substantial completion date of July 31, 2026"
+            }
+          },
+          {
+            "date": "2026-08-31",
+            "time": "",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 2,
+              "quote": "Substantial Completion date will be extended to August 31, 2026"
+            }
+          }
+        ],
+        "fingerprint": "ff8e2dd3f9edd52742776534d02de6bc7cf550a551a374b0c055c1e671288c3a",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "7d83bd382c7715a8f18f",
+        "category": "missing",
+        "title": "Geotechnical report unavailable",
+        "summary": "There is no Geotechnical Report available.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Question 1: Is there a Geotechnical Report available? If not, Dewatering cannot be accurately assessed and must be removed from the project scope (aside from nominal surface water entering an excavation). Please advise. Response 1: There is no Geotechnical Report available."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "geotechnical_report",
+        "fingerprint": "d8eada99e70e85836c67f2bf037cf1a600dca2c08541b48d4b0bd19c676fff20",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "35ab474b3f7ce5d9e0e0",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "fingerprint": "6277debec70a083cd021d3776eef606ee6dbb7afc590363dbb841c3a722d6656",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "43ca7324266a66e332b3",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "5. Bidders shall ADD / REMOVE & REPLACE the following Contract Drawings: (4 pages)  Drawing C5.1: STANDARD DETAILS  Drawing W1.2: PROPOSED PROCESS & INSTRUMENTATION DIAGRAM  Drawing W2.1: EXISTING FLOOR & REMOVAL PLAN  Drawing W2.2: PROPOSED FLOOR PLAN",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "5. Bidders shall ADD / REMOVE & REPLACE the following Contract Drawings: (4 pages)  Drawing C5.1: STANDARD DETAILS  Drawing W1.2: PROPOSED PROCESS & INSTRUMENTATION DIAGRAM  Drawing W2.1: EXISTING FLOOR & REMOVAL PLAN  Drawing W2.2: PROPOSED FLOOR PLAN"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "C5.1",
+          "W1.2",
+          "W2.1",
+          "W2.2"
+        ],
+        "fingerprint": "ff01cba43b16e894e3e8c21b9b455c7162251158cf5313cf1c52e5b5a425773f",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f758f660d13c8a52afd0",
+        "category": "coverage",
+        "title": "Addendum numbering gap",
+        "summary": "No supplied document is labeled addendum 1. Confirm the package with its issuer; existence and contents are unverified.",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "ADDENDUM No. 2 Date: January 7, 2026 Project No: M20051 Project Name: Request for Proposal: Town of Shelburne, Well 1 Upgrades To: All Bidders This Addendum consists of 5 pages tot"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "addendum_gap",
+        "fingerprint": "0f13f32996965c9aa0827471948d0f955bf68f9a63f5e98f1c59a30da068a20f",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "e363a0c4109a90267088",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "2. Bidders shall REMOVE AND REPLACE page 29 of Section B: Schedule of Unit Prices, Schedule B: Pumphouse Work attached (1 page).",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "2. Bidders shall REMOVE AND REPLACE page 29 of Section B: Schedule of Unit Prices, Schedule B: Pumphouse Work attached (1 page)."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "e735733a5b266b45b3c7bf78974b48bb1b44626396c30b3353e6f9a961617b6c",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "11ddb6a93336216cb02b",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "3. Bidders shall REMOVE AND REPLACE page 18 concerning Item B4 f) of the Special Provisions attached. (1 page)",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "3. Bidders shall REMOVE AND REPLACE page 18 concerning Item B4 f) of the Special Provisions attached. (1 page)"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "be56bb3655c2e241addf3de1a22181e255cbe29845020770df28728a943c4621",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "6024faee353511e629cc",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "4. Bidders shall REMOVE & REPLACE the following Specifications:  Specification 15420: Chemical Feed Pumps & Accessories (4 pages)",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "4. Bidders shall REMOVE & REPLACE the following Specifications:  Specification 15420: Chemical Feed Pumps & Accessories (4 pages)"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "f64a919c6031d6912d9628401af92608d49547ce4aa9704f5325e24987f27b99",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "bd2d88471c96e27fff3e",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer.",
+        "evidence": [
+          {
+            "document": "addendum_03",
+            "page": 2,
+            "quote": "Question 1: What are the working hours in Shelburne? Response 1: Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "2e77737f024690c26c4a9291738bddaf7a96f5563dabe85535f184d57550e03d",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f8e79afc6e127e2b4a6c",
+        "category": "clarification",
+        "title": "Building permit payment clarified",
+        "summary": "Yes, the Building Permit will be paid for by the Owner.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Question 3: Will the building permit be paid for by the Owner, if not can a Cash Allowance be provided as costs are difficult to estimate for the cost of a permit. Response 3: Yes, the Building Permit will be paid for by the Owner."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "building_permit_payment",
+        "fingerprint": "b4ad9d8690fe06e118bfdc22cf762e6ac25c63515c9945819918c4b3c37afa88",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      }
+    ],
+    "archived": [],
+    "events": [
+      {
+        "id": "f81d818b71e44cb4a1dbb62dab7d3300",
+        "kind": "updated",
+        "title": "Electronic bid deadline",
+        "at": "Sample",
+        "finding_id": "fb691741017b45bd67f0",
+        "previous_summary": "Latest identified date: 2026-01-29 at 2:00:00 p.m. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "16bc9bd91f1c4620ae9d91e0bea65b3f",
+        "kind": "updated",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": "Latest identified date: 2026-02-02 at 5:00 pm. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "0ac1301bc04649ecb9cbdac2db48fb87",
+        "kind": "updated",
+        "title": "Question deadline",
+        "at": "Sample",
+        "finding_id": "4a4c974ea9eac29c3ad4",
+        "previous_summary": "Latest identified date: 2026-01-22 at 5:00 p.m. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "c0a844a209d640379af8e7c586e56584",
+        "kind": "new",
+        "title": "Substantial completion date",
+        "at": "Sample",
+        "finding_id": "0e2551d3700031101d7b",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "4cfd7ce124374c83936784a81d7b2fcc",
+        "kind": "new",
+        "title": "Geotechnical report unavailable",
+        "at": "Sample",
+        "finding_id": "7d83bd382c7715a8f18f",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d603ed1b8f8945fe96ca208d5107a578",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "43ca7324266a66e332b3",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "dbf28fcca3614fe28b488a2860b9ab51",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "e363a0c4109a90267088",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bf17d8f7bb2a4a41bcdbda57bb62ee6b",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "11ddb6a93336216cb02b",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d3e3ca15d75b4ded97c63978313238fb",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "6024faee353511e629cc",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "fe7b3ea6e2c14f608106f98dd2bedf94",
+        "kind": "new",
+        "title": "Building permit payment clarified",
+        "at": "Sample",
+        "finding_id": "f8e79afc6e127e2b4a6c",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "2a1d5b7c95834b7f8659520380f469b0",
+        "kind": "uploaded",
+        "title": "Addendum_04.pdf",
+        "at": "Sample",
+        "document_id": "addendum_04"
+      },
+      {
+        "id": "9b5ce49c920d415e94a1673b500a5048",
+        "kind": "new",
+        "title": "Electronic bid deadline",
+        "at": "Sample",
+        "finding_id": "fb691741017b45bd67f0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "81875a3a26d34b5bbae98ed97d7bf649",
+        "kind": "new",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d114f674c97d4356988aec99d5fc245b",
+        "kind": "new",
+        "title": "Question deadline",
+        "at": "Sample",
+        "finding_id": "4a4c974ea9eac29c3ad4",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bc2965f0d5684183980d411cbcffea4c",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "35ab474b3f7ce5d9e0e0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d446ba77b82d4418ba653635be7cd35e",
+        "kind": "new",
+        "title": "Addendum numbering gap",
+        "at": "Sample",
+        "finding_id": "f758f660d13c8a52afd0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "9c8693591a9c42bb87aef2338d6ccbde",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "bd2d88471c96e27fff3e",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "49ab0c06a2a54c6289d21f8d0e0518dd",
+        "kind": "uploaded",
+        "title": "Drawings.pdf",
+        "at": "Sample",
+        "document_id": "drawings"
+      },
+      {
+        "id": "f53b8f5722d34a1190845dab2516462e",
+        "kind": "uploaded",
+        "title": "Addendum_03.pdf",
+        "at": "Sample",
+        "document_id": "addendum_03"
+      },
+      {
+        "id": "cfbf0d90432e46b284a93557d356b070",
+        "kind": "uploaded",
+        "title": "Addendum_02.pdf",
+        "at": "Sample",
+        "document_id": "addendum_02"
+      },
+      {
+        "id": "dcf314fac9e446a3a0be57469111fc3a",
+        "kind": "uploaded",
+        "title": "RFP.pdf",
+        "at": "Sample",
+        "document_id": "rfp"
+      },
+      {
+        "id": "c903eb84e7c746b0b9ac7b962a8cd1a2",
+        "kind": "created",
+        "title": "Well 1 Upgrades",
+        "at": "Sample"
+      }
+    ],
+    "metrics": {
+      "documents": 5,
+      "pages": 621,
+      "findings": 13,
+      "text_pages": 621,
+      "analysis_seconds": 0.065
+    },
+    "llm": null,
+    "stage": 1
+  },
+  {
+    "id": "demo",
+    "name": "Well 1 Upgrades",
+    "reference": "M20051",
+    "created_at": "Sample",
+    "updated_at": "Sample",
+    "sample": true,
+    "mode": "rules",
+    "documents": [
+      {
+        "id": "rfp",
+        "filename": "RFP.pdf",
+        "page_count": 566,
+        "addendum": null,
+        "kind": "Tender document",
+        "source_url": "https://www.shelburne.ca/media/biplqoxw/m20051_shelburne-well1-rfp_final_2025-12-10.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_02",
+        "filename": "Addendum_02.pdf",
+        "page_count": 5,
+        "addendum": 2,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/dejfwyb2/m20051_add2_final_2025-01-07.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_03",
+        "filename": "Addendum_03.pdf",
+        "page_count": 2,
+        "addendum": 3,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/mrpmgqpq/m20051_add3_final_2025-01-09.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_04",
+        "filename": "Addendum_04.pdf",
+        "page_count": 14,
+        "addendum": 4,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/lknhypak/m20051_add4_final_2026-01-20.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_05",
+        "filename": "Addendum_05.pdf",
+        "page_count": 40,
+        "addendum": 5,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/i21lztt1/m20051_add5_final_2026-01-23.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_06",
+        "filename": "Addendum_06.pdf",
+        "page_count": 8,
+        "addendum": 6,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/cnae2ijr/m20051_add6_final_2026-02-06.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_07",
+        "filename": "Addendum_07.pdf",
+        "page_count": 1,
+        "addendum": 7,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/e3ghweuh/m20051_add7_final_2026-02-10.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "addendum_08",
+        "filename": "Addendum_08.pdf",
+        "page_count": 2,
+        "addendum": 8,
+        "kind": "Addendum",
+        "source_url": "https://www.shelburne.ca/media/k0adtxmp/m20051_add8_final_2026-02-11.pdf",
+        "unreadable_pages": 0
+      },
+      {
+        "id": "drawings",
+        "filename": "Drawings.pdf",
+        "page_count": 34,
+        "addendum": null,
+        "kind": "Drawings",
+        "source_url": "https://www.shelburne.ca/media/dinhh5tw/m20051_tos_drawings_ift_final_2025-12-09.pdf",
+        "unreadable_pages": 0
+      }
+    ],
+    "findings": [
+      {
+        "id": "fb691741017b45bd67f0",
+        "category": "deadline",
+        "title": "Electronic bid deadline",
+        "summary": "Latest identified date: 2026-02-12 at 2:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 1,
+            "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "Closing Date has been extended until: Thursday, February 12, 2026 at 2:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "electronic_bid_deadline",
+        "current": "2026-02-12",
+        "history": [
+          {
+            "date": "2026-01-29",
+            "time": "2:00:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 1,
+              "quote": "Closing Date: Thursday, January 29, 2026 Closing Time: 2:00:00 p.m."
+            }
+          },
+          {
+            "date": "2026-02-12",
+            "time": "2:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "Closing Date has been extended until: Thursday, February 12, 2026 at 2:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "d007f5623bb8292a993c0a86a0395b7e0fec3deabe59c0fc868af50737f42f64",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "fef8e55c3a3d5013f3a6",
+        "category": "deadline",
+        "title": "Hard-copy pricing deadline",
+        "summary": "Latest identified date: 2026-02-17 at 5:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 9,
+            "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "hard copy submissions within two (2) business days (48 hours) to S. Burnett & Associates Limited’s office by Monday, February 16, 2026 before 5:00 p.m."
+          },
+          {
+            "document": "addendum_07",
+            "page": 1,
+            "quote": "hard copy submission of the Request for Proposal detailed in Section 1.6 of the Contract Documents is to be received at the office of S. Burnett & Associates Limited by 5:00 p.m. on Tuesday, February 17, 2026"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "hard_copy_pricing_deadline",
+        "current": "2026-02-17",
+        "history": [
+          {
+            "date": "2026-02-02",
+            "time": "5:00 pm",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 9,
+              "quote": "hard copy” submission. Contractors are required to submit the “hard copy” of the complete Proposal Form package (including certified cheque or bid bond) to the offices of S. Burnett & Associates Limited within two (2) business days (48 hours) of the closing date and time on Monday, February 2, 2026, before 5:00 pm"
+            }
+          },
+          {
+            "date": "2026-02-16",
+            "time": "5:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "hard copy submissions within two (2) business days (48 hours) to S. Burnett & Associates Limited’s office by Monday, February 16, 2026 before 5:00 p.m."
+            }
+          },
+          {
+            "date": "2026-02-17",
+            "time": "5:00 p.m.",
+            "version": 7,
+            "source": {
+              "document": "addendum_07",
+              "page": 1,
+              "quote": "hard copy submission of the Request for Proposal detailed in Section 1.6 of the Contract Documents is to be received at the office of S. Burnett & Associates Limited by 5:00 p.m. on Tuesday, February 17, 2026"
+            }
+          }
+        ],
+        "fingerprint": "bcad8ca04c6f0457452aa5ca5cb1119377c63d60d86f65082c17255854aeabfc",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "4a4c974ea9eac29c3ad4",
+        "category": "deadline",
+        "title": "Question deadline",
+        "summary": "Latest identified date: 2026-02-05 at 5:00 p.m. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "rfp",
+            "page": 8,
+            "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+          },
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "Question Period has been extended to Thursday, February 5, 2026 at 5:00 p.m."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "question_deadline",
+        "current": "2026-02-05",
+        "history": [
+          {
+            "date": "2026-01-22",
+            "time": "5:00 p.m.",
+            "version": 0,
+            "source": {
+              "document": "rfp",
+              "page": 8,
+              "quote": "Questions will be accepted until Thursday, January 22, 2026 at 5:00 p.m."
+            }
+          },
+          {
+            "date": "2026-02-05",
+            "time": "5:00 p.m.",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 1,
+              "quote": "Question Period has been extended to Thursday, February 5, 2026 at 5:00 p.m."
+            }
+          }
+        ],
+        "fingerprint": "d48e859fb4a4f9c6d91bd460c4e18de94b836a03ee58040f4fc8388fa5024636",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "updated",
+        "reviewed_at": null
+      },
+      {
+        "id": "0e2551d3700031101d7b",
+        "category": "deadline",
+        "title": "Substantial completion date",
+        "summary": "Latest identified date: 2026-08-31. Verify against the complete tender package.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "substantial completion date of July 31, 2026"
+          },
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Substantial Completion date will be extended to August 31, 2026"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "substantial_completion",
+        "current": "2026-08-31",
+        "history": [
+          {
+            "date": "2026-07-31",
+            "time": "",
+            "version": 0,
+            "source": {
+              "document": "addendum_04",
+              "page": 2,
+              "quote": "substantial completion date of July 31, 2026"
+            }
+          },
+          {
+            "date": "2026-08-31",
+            "time": "",
+            "version": 4,
+            "source": {
+              "document": "addendum_04",
+              "page": 2,
+              "quote": "Substantial Completion date will be extended to August 31, 2026"
+            }
+          }
+        ],
+        "fingerprint": "ff8e2dd3f9edd52742776534d02de6bc7cf550a551a374b0c055c1e671288c3a",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "7d83bd382c7715a8f18f",
+        "category": "missing",
+        "title": "Geotechnical report unavailable",
+        "summary": "There is no Geotechnical Report available.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Question 1: Is there a Geotechnical Report available? If not, Dewatering cannot be accurately assessed and must be removed from the project scope (aside from nominal surface water entering an excavation). Please advise. Response 1: There is no Geotechnical Report available."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "geotechnical_report",
+        "fingerprint": "d8eada99e70e85836c67f2bf037cf1a600dca2c08541b48d4b0bd19c676fff20",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "35ab474b3f7ce5d9e0e0",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "1. Bidders shall ADD the following drawings to the Contract Documents (3 pages):  M1: MECHANICAL SCHEDULES, LEGEND AND DETAILS  M2: EXISTING BUILDING LAYOUT  M3: PROPOSED BUILDING LAYOUT"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "M1",
+          "M2",
+          "M3"
+        ],
+        "fingerprint": "6277debec70a083cd021d3776eef606ee6dbb7afc590363dbb841c3a722d6656",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "43ca7324266a66e332b3",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "5. Bidders shall ADD / REMOVE & REPLACE the following Contract Drawings: (4 pages)  Drawing C5.1: STANDARD DETAILS  Drawing W1.2: PROPOSED PROCESS & INSTRUMENTATION DIAGRAM  Drawing W2.1: EXISTING FLOOR & REMOVAL PLAN  Drawing W2.2: PROPOSED FLOOR PLAN",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "5. Bidders shall ADD / REMOVE & REPLACE the following Contract Drawings: (4 pages)  Drawing C5.1: STANDARD DETAILS  Drawing W1.2: PROPOSED PROCESS & INSTRUMENTATION DIAGRAM  Drawing W2.1: EXISTING FLOOR & REMOVAL PLAN  Drawing W2.2: PROPOSED FLOOR PLAN"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "C5.1",
+          "W1.2",
+          "W2.1",
+          "W2.2"
+        ],
+        "fingerprint": "ff01cba43b16e894e3e8c21b9b455c7162251158cf5313cf1c52e5b5a425773f",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "9c53b747467976004c00",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "3. Bidders shall REMOVE & REPLACE the following Contract Drawings: (15 pages)  Drawing E1.1: LEGEND AND DUCTBANKS DETAILS  Drawing E1.2: SITE PLAN  Drawing E2.1: EXISTING SINGLE LINE DIAGRAM, MCC ARRANGEMENT AND LIGHTING PANEL SCHEDULE  Drawing E2.2: PROPOSED SINGLE LINE DIAGRAM, MCC ARRANGEMENT AND LIGHTING PANEL SCHEDULE",
+        "evidence": [
+          {
+            "document": "addendum_05",
+            "page": 1,
+            "quote": "3. Bidders shall REMOVE & REPLACE the following Contract Drawings: (15 pages)  Drawing E1.1: LEGEND AND DUCTBANKS DETAILS  Drawing E1.2: SITE PLAN  Drawing E2.1: EXISTING SINGLE LINE DIAGRAM, MCC ARRANGEMENT AND LIGHTING PANEL SCHEDULE  Drawing E2.2: PROPOSED SINGLE LINE DIAGRAM, MCC ARRANGEMENT AND LIGHTING PANEL SCHEDULE"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "E1.1",
+          "E1.2",
+          "E2.1",
+          "E2.2"
+        ],
+        "fingerprint": "d72c00b80647b2024e334e1997fcddac294305185e908dd860b8aa2434bfcacf",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "6396b170de6b3686809f",
+        "category": "drawings",
+        "title": "Drawing or sketch revision",
+        "summary": "3. Bidders shall ADD the following Sketches: (2 pages) • SK.1: PROPSED SITE PLAN • SK.2: PROPOSED GRADING PLAN",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 1,
+            "quote": "3. Bidders shall ADD the following Sketches: (2 pages) • SK.1: PROPSED SITE PLAN • SK.2: PROPOSED GRADING PLAN"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "revised_drawing_ids",
+        "drawing_ids": [
+          "SK.1",
+          "SK.2"
+        ],
+        "fingerprint": "2d8017f643562ee83a011860873087fa9eed7fd14566374f77f58b3b22e9c2d7",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "febbdad1bf51ff6f735e",
+        "category": "drawings",
+        "title": "Drawing reference superseded",
+        "summary": "2. Bidders shall ignore Detail 2 on Drawing C5.1 and refer to the Detail 5 on Drawing E1.1 for the bollard detail. Detail 2 on Drawing C5.1 will be removed in the IFC drawing set.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 1,
+            "quote": "2. Bidders shall ignore Detail 2 on Drawing C5.1 and refer to the Detail 5 on Drawing E1.1 for the bollard detail. Detail 2 on Drawing C5.1 will be removed in the IFC drawing set."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "drawing_reference_override",
+        "fingerprint": "9fab53d962c4887b01c3ab9ef2fbfe91c65b12c7e9b42282b49d7535f8aba6b8",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "e8253e29037d37553e7f",
+        "category": "pricing",
+        "title": "Duplicate pricing item correction",
+        "summary": "1. Bidders shall REMOVE & REPLACE page 28 of the Schedule of Unit Prices, concerning the deletion of duplicated Schedule B, Item B2 c), attached (1 page).",
+        "evidence": [
+          {
+            "document": "addendum_08",
+            "page": 1,
+            "quote": "1. Bidders shall REMOVE & REPLACE page 28 of the Schedule of Unit Prices, concerning the deletion of duplicated Schedule B, Item B2 c), attached (1 page)."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "duplicate_bid_item",
+        "fingerprint": "f74c4a9bf35ef82962f138a0e0ec1e2964cde77706b665f35d03f0c3a1445410",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f758f660d13c8a52afd0",
+        "category": "coverage",
+        "title": "Addendum numbering gap",
+        "summary": "No supplied document is labeled addendum 1. Confirm the package with its issuer; existence and contents are unverified.",
+        "evidence": [
+          {
+            "document": "addendum_02",
+            "page": 1,
+            "quote": "ADDENDUM No. 2 Date: January 7, 2026 Project No: M20051 Project Name: Request for Proposal: Town of Shelburne, Well 1 Upgrades To: All Bidders This Addendum consists of 5 pages tot"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "addendum_gap",
+        "fingerprint": "0f13f32996965c9aa0827471948d0f955bf68f9a63f5e98f1c59a30da068a20f",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "e363a0c4109a90267088",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "2. Bidders shall REMOVE AND REPLACE page 29 of Section B: Schedule of Unit Prices, Schedule B: Pumphouse Work attached (1 page).",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "2. Bidders shall REMOVE AND REPLACE page 29 of Section B: Schedule of Unit Prices, Schedule B: Pumphouse Work attached (1 page)."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "e735733a5b266b45b3c7bf78974b48bb1b44626396c30b3353e6f9a961617b6c",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "11ddb6a93336216cb02b",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "3. Bidders shall REMOVE AND REPLACE page 18 concerning Item B4 f) of the Special Provisions attached. (1 page)",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 1,
+            "quote": "3. Bidders shall REMOVE AND REPLACE page 18 concerning Item B4 f) of the Special Provisions attached. (1 page)"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "be56bb3655c2e241addf3de1a22181e255cbe29845020770df28728a943c4621",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "6024faee353511e629cc",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "4. Bidders shall REMOVE & REPLACE the following Specifications:  Specification 15420: Chemical Feed Pumps & Accessories (4 pages)",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "4. Bidders shall REMOVE & REPLACE the following Specifications:  Specification 15420: Chemical Feed Pumps & Accessories (4 pages)"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "f64a919c6031d6912d9628401af92608d49547ce4aa9704f5325e24987f27b99",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "548345f0b625dc99153b",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "1. Bidders shall REMOVE AND REPLACE page 32 of Section B: Schedule of Unit Prices, Schedule D: Contingencies attached (1 page).",
+        "evidence": [
+          {
+            "document": "addendum_05",
+            "page": 1,
+            "quote": "1. Bidders shall REMOVE AND REPLACE page 32 of Section B: Schedule of Unit Prices, Schedule D: Contingencies attached (1 page)."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "21d984d08c49847db633cdb6e1e39d375ee7bfcc0a7efa99a008472289d71821",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "a394517d9f10b35ee6a5",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "2. Bidders shall ADD / REMOVE & REPLACE the following Specifications:  REPLACE Specification 16120: Wires & Cables (5 pages)  REPLACE Specification 16480: Motor Control Centres (9 pages)  ADD Specification 16481: VFD, Harmonic Filter Transformer and dv/dt Filter (8 pages)",
+        "evidence": [
+          {
+            "document": "addendum_05",
+            "page": 1,
+            "quote": "2. Bidders shall ADD / REMOVE & REPLACE the following Specifications:  REPLACE Specification 16120: Wires & Cables (5 pages)  REPLACE Specification 16480: Motor Control Centres (9 pages)  ADD Specification 16481: VFD, Harmonic Filter Transformer and dv/dt Filter (8 pages)"
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "1b3d891da8b4d3caac0de327ec08f4744be34bd1fe16779543840063715143d9",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "6f590e4ee5d437afb6f3",
+        "category": "revision",
+        "title": "Document replacement instruction",
+        "summary": "1. Bidders shall REMOVE & REPLACE page 28 and page 32 of the Schedule of Unit Prices, attached (2 pages).",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 1,
+            "quote": "1. Bidders shall REMOVE & REPLACE page 28 and page 32 of the Schedule of Unit Prices, attached (2 pages)."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "document_revision",
+        "fingerprint": "210e0259b39626457df86e2bc19b9e48425a0c8322f521fcf20804e857a01b6b",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "bd2d88471c96e27fff3e",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer.",
+        "evidence": [
+          {
+            "document": "addendum_03",
+            "page": 2,
+            "quote": "Question 1: What are the working hours in Shelburne? Response 1: Work hours are from 7:00 a.m. to 7:00 p.m. weekdays and Saturday. Contractor shall avoid Sunday work; however special requests can be made through the Owner and Engineer."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "2e77737f024690c26c4a9291738bddaf7a96f5563dabe85535f184d57550e03d",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "735e5837050090dc0aba",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Items D5 through D10 are to be Supply & Install. Please refer to revised attached Schedule of Unit Prices.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 1,
+            "quote": "Question 1: Are Items D5 through D10 on the schedule of unit prices to be supply & install? Or supply only? Response 1: Items D5 through D10 are to be Supply & Install. Please refer to revised attached Schedule of Unit Prices."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "a57cc8e55e76785531db3e02fb0ec942a75e6cbe20b1da75474331996719de2a",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "b8304f1c93f54e7ef4fc",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Yes, a project list with comparable ongoing projects and completed project is acceptable.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 2,
+            "quote": "Question 2: Would the Owner consider allowing the inclusion of highly comparable ongoing projects, in addition to completed ones, to complete the list of reference projects? Response 2: Yes, a project list with comparable ongoing projects and completed project is acceptable."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "0f5dbb02b145bd98c59b979beefe14cba264317adbd8abfea280672508678fa4",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "7ab4d899a5f66f7b0454",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Yes, an additional appendix is acceptable.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 2,
+            "quote": "Question 3: Given the limited space provided for project descriptions, would the Owner accept a short appendix with brief project descriptions for clarity? Response 3: Yes, an additional appendix is acceptable."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "0ea137d3f815b608e9d81edb5fb6949704bac9bc95f877c377bb5a0266010b33",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f9738b725a2b9b653078",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "GPR and ground grid testing are not required.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 2,
+            "quote": "Question 6: Please refer to Specification 16012, Item 3.3 – Please confirm that a GPR study and ground grid system testing indicated in this item is NOT required since this is an existing site with an existing grounding system? Response 6: GPR and ground grid testing are not required."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "7c071959c4111396e904bd937bc0593f5d8c4bb99a33d2b27de1933d82a8a1da",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "562d0cf2827ce66fee40",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "10KAIC is acceptable.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 2,
+            "quote": "Question 7: Please refer to Specification 16400, Item 2.9.2 – This item states that panels shall be series rated for 22kAIC between main breaker and feeder breakers, however on DWG E2.2, the provided panel schedule for panel LP-A indicates that the main device shall be main lugs only. Please confirm if this panel is to be 22kAIC rated, despite being fed from a 30kVA transformer, or if this panel can be provided as 10kAIC since item 2.3 states that bus and feeder breakers shall be rated for 10,000A interrupting capacity? Response 7: 10KAIC is acceptable."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "fd9a120b8e0e23783c875e34bfc0a8908e32f8e6ca7fd084e8fb3217905cb7e7",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "b680ac416a550634a133",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Either is acceptable.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 3,
+            "quote": "Question 10: Specification 16627, Item 2.2.1 – This item indicates that the ATS can be provided as either contactor type of breaker type, however, DWG E2.2 indicates a contactor type ATS. Please confirm if the integrated ATS into the proposed new MCC needs to be contactor type or if breaker type can be provided? Response 10: Either is acceptable."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "3a204419283c62da689e11594b6975bbd0e0bee0f463aceb95ca99670430cfab",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "d1de6bb06e85a9bf1f7f",
+        "category": "clarification",
+        "title": "Bidder question clarified",
+        "summary": "Thermistor trip card not required. Please refer to Addendum No. 5 updates.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 3,
+            "quote": "Question 11: Refer to DWG E2.3, Detail 4 – In this schematic, a ‘thermistor trip card’ is shown. Please confirm that this is a thermal protection relay that will be free-issued to the MCC vendor and factory installed by the MCC vendor? Response 11: Thermistor trip card not required. Please refer to Addendum No. 5 updates."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "bidder_clarification",
+        "fingerprint": "c0fcab09efc4bb67611fc82bb776885014e59e630c9c25c75389ddedb80a51b5",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "f8e79afc6e127e2b4a6c",
+        "category": "clarification",
+        "title": "Building permit payment clarified",
+        "summary": "Yes, the Building Permit will be paid for by the Owner.",
+        "evidence": [
+          {
+            "document": "addendum_04",
+            "page": 2,
+            "quote": "Question 3: Will the building permit be paid for by the Owner, if not can a Cash Allowance be provided as costs are difficult to estimate for the cost of a permit. Response 3: Yes, the Building Permit will be paid for by the Owner."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "building_permit_payment",
+        "fingerprint": "b4ad9d8690fe06e118bfdc22cf762e6ac25c63515c9945819918c4b3c37afa88",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      },
+      {
+        "id": "248c1416ca7d5e6aaab6",
+        "category": "clarification",
+        "title": "Drawing conflict clarified by addendum",
+        "summary": "The existing Bell pedestal will remain in the existing location and will not be relocated. Please see SK.1 and SK.2, attached, with instructions to move the fence to keep the existing Bell pedestal outside of the fence limits.",
+        "evidence": [
+          {
+            "document": "addendum_06",
+            "page": 2,
+            "quote": "Question 5: Drawing E1.2 shows connection to the existing bell pedestal, however, Drawing C2.2 shows it being relocated outside of the fence. Please confirm if this pedestal is being relocated or not. Response 5: The existing Bell pedestal will remain in the existing location and will not be relocated. Please see SK.1 and SK.2, attached, with instructions to move the fence to keep the existing Bell pedestal outside of the fence limits."
+          }
+        ],
+        "status": "pending",
+        "method": "rules",
+        "field": "resolved_drawing_conflict",
+        "fingerprint": "510e7a976222c666033f746a131da07cdc562c27767687aae7c1c4e6816e1617",
+        "note": "",
+        "first_seen": "Sample",
+        "last_change_at": "Sample",
+        "change": "new",
+        "reviewed_at": null
+      }
+    ],
+    "archived": [],
+    "events": [
+      {
+        "id": "6c70c95fe55c4970ac63e1ba36818f13",
+        "kind": "updated",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": "Latest identified date: 2026-02-16 at 5:00 p.m. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "fcdabfeaccc74bfd8e15a35bfbcac3a3",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "9c53b747467976004c00",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "51006db4a63c488c8295d8a5daf11c58",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "6396b170de6b3686809f",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "1a3c44667eac4db498ee31a3c48b508e",
+        "kind": "new",
+        "title": "Drawing reference superseded",
+        "at": "Sample",
+        "finding_id": "febbdad1bf51ff6f735e",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "c68c3fb55fbf44e495aad744ed6cdb19",
+        "kind": "new",
+        "title": "Duplicate pricing item correction",
+        "at": "Sample",
+        "finding_id": "e8253e29037d37553e7f",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "1df284da9247439792a61979bb5ff770",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "548345f0b625dc99153b",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "ec3d454baab84e1d9bc862f22ad6ff2f",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "a394517d9f10b35ee6a5",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "fafaad05c7c647a283c6c90f2470c1bb",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "6f590e4ee5d437afb6f3",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "0db1147a825041e2aeed45836f2c2d4c",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "735e5837050090dc0aba",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "552bac980e8548f3819daeab408fec32",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "b8304f1c93f54e7ef4fc",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "8af0af1540c64c97af1144f5d6c9199c",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "7ab4d899a5f66f7b0454",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "f32d5811e6e44498a11fd15ec8ebf943",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "f9738b725a2b9b653078",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "e6694425755b4a04923532eb9d15d451",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "562d0cf2827ce66fee40",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bd06b328e80e4e86adb9dfbe59cddb53",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "b680ac416a550634a133",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "c572b1a37dbb4369b21bddb2952c0611",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "d1de6bb06e85a9bf1f7f",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "b76a5bf7d441422783670f074cc59bb5",
+        "kind": "new",
+        "title": "Drawing conflict clarified by addendum",
+        "at": "Sample",
+        "finding_id": "248c1416ca7d5e6aaab6",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "25cf1f930d174ed7a0dfe3ea9d6f9c7a",
+        "kind": "uploaded",
+        "title": "Addendum_08.pdf",
+        "at": "Sample",
+        "document_id": "addendum_08"
+      },
+      {
+        "id": "fd686c0cce4c438f91230314ce30cee5",
+        "kind": "uploaded",
+        "title": "Addendum_07.pdf",
+        "at": "Sample",
+        "document_id": "addendum_07"
+      },
+      {
+        "id": "62503e379bb344a8be9f1a3d36a89c19",
+        "kind": "uploaded",
+        "title": "Addendum_06.pdf",
+        "at": "Sample",
+        "document_id": "addendum_06"
+      },
+      {
+        "id": "868ed62b317b4230943ebefe432caafa",
+        "kind": "uploaded",
+        "title": "Addendum_05.pdf",
+        "at": "Sample",
+        "document_id": "addendum_05"
+      },
+      {
+        "id": "f81d818b71e44cb4a1dbb62dab7d3300",
+        "kind": "updated",
+        "title": "Electronic bid deadline",
+        "at": "Sample",
+        "finding_id": "fb691741017b45bd67f0",
+        "previous_summary": "Latest identified date: 2026-01-29 at 2:00:00 p.m. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "16bc9bd91f1c4620ae9d91e0bea65b3f",
+        "kind": "updated",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": "Latest identified date: 2026-02-02 at 5:00 pm. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "0ac1301bc04649ecb9cbdac2db48fb87",
+        "kind": "updated",
+        "title": "Question deadline",
+        "at": "Sample",
+        "finding_id": "4a4c974ea9eac29c3ad4",
+        "previous_summary": "Latest identified date: 2026-01-22 at 5:00 p.m. Verify against the complete tender package.",
+        "previous_status": "pending"
+      },
+      {
+        "id": "c0a844a209d640379af8e7c586e56584",
+        "kind": "new",
+        "title": "Substantial completion date",
+        "at": "Sample",
+        "finding_id": "0e2551d3700031101d7b",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "4cfd7ce124374c83936784a81d7b2fcc",
+        "kind": "new",
+        "title": "Geotechnical report unavailable",
+        "at": "Sample",
+        "finding_id": "7d83bd382c7715a8f18f",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d603ed1b8f8945fe96ca208d5107a578",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "43ca7324266a66e332b3",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "dbf28fcca3614fe28b488a2860b9ab51",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "e363a0c4109a90267088",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bf17d8f7bb2a4a41bcdbda57bb62ee6b",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "11ddb6a93336216cb02b",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d3e3ca15d75b4ded97c63978313238fb",
+        "kind": "new",
+        "title": "Document replacement instruction",
+        "at": "Sample",
+        "finding_id": "6024faee353511e629cc",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "fe7b3ea6e2c14f608106f98dd2bedf94",
+        "kind": "new",
+        "title": "Building permit payment clarified",
+        "at": "Sample",
+        "finding_id": "f8e79afc6e127e2b4a6c",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "2a1d5b7c95834b7f8659520380f469b0",
+        "kind": "uploaded",
+        "title": "Addendum_04.pdf",
+        "at": "Sample",
+        "document_id": "addendum_04"
+      },
+      {
+        "id": "9b5ce49c920d415e94a1673b500a5048",
+        "kind": "new",
+        "title": "Electronic bid deadline",
+        "at": "Sample",
+        "finding_id": "fb691741017b45bd67f0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "81875a3a26d34b5bbae98ed97d7bf649",
+        "kind": "new",
+        "title": "Hard-copy pricing deadline",
+        "at": "Sample",
+        "finding_id": "fef8e55c3a3d5013f3a6",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d114f674c97d4356988aec99d5fc245b",
+        "kind": "new",
+        "title": "Question deadline",
+        "at": "Sample",
+        "finding_id": "4a4c974ea9eac29c3ad4",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "bc2965f0d5684183980d411cbcffea4c",
+        "kind": "new",
+        "title": "Drawing or sketch revision",
+        "at": "Sample",
+        "finding_id": "35ab474b3f7ce5d9e0e0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "d446ba77b82d4418ba653635be7cd35e",
+        "kind": "new",
+        "title": "Addendum numbering gap",
+        "at": "Sample",
+        "finding_id": "f758f660d13c8a52afd0",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "9c8693591a9c42bb87aef2338d6ccbde",
+        "kind": "new",
+        "title": "Bidder question clarified",
+        "at": "Sample",
+        "finding_id": "bd2d88471c96e27fff3e",
+        "previous_summary": null,
+        "previous_status": null
+      },
+      {
+        "id": "49ab0c06a2a54c6289d21f8d0e0518dd",
+        "kind": "uploaded",
+        "title": "Drawings.pdf",
+        "at": "Sample",
+        "document_id": "drawings"
+      },
+      {
+        "id": "f53b8f5722d34a1190845dab2516462e",
+        "kind": "uploaded",
+        "title": "Addendum_03.pdf",
+        "at": "Sample",
+        "document_id": "addendum_03"
+      },
+      {
+        "id": "cfbf0d90432e46b284a93557d356b070",
+        "kind": "uploaded",
+        "title": "Addendum_02.pdf",
+        "at": "Sample",
+        "document_id": "addendum_02"
+      },
+      {
+        "id": "dcf314fac9e446a3a0be57469111fc3a",
+        "kind": "uploaded",
+        "title": "RFP.pdf",
+        "at": "Sample",
+        "document_id": "rfp"
+      },
+      {
+        "id": "c903eb84e7c746b0b9ac7b962a8cd1a2",
+        "kind": "created",
+        "title": "Well 1 Upgrades",
+        "at": "Sample"
+      }
+    ],
+    "metrics": {
+      "documents": 9,
+      "pages": 672,
+      "findings": 28,
+      "text_pages": 672,
+      "analysis_seconds": 0.069
+    },
+    "llm": null,
+    "stage": 2
+  }
+]

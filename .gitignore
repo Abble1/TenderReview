@@ -1,0 +1,35 @@
+# Credentials and local deployment settings
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# JavaScript and build output
+node_modules/
+dist/
+
+# Private documents and local project state
+data/raw/
+data/workspace/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

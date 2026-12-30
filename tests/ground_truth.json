@@ -1,0 +1,24 @@
+{
+  "project_id": "M20051",
+  "purpose": "Hand-labeled smoke-test cases. Not an exhaustive list of all changes or an independent generalization benchmark.",
+  "page_numbering": "1-based physical PDF page, not printed sheet or section number.",
+  "cases": [
+    {"id":"T01","type":"deadline_update","field":"electronic_bid_deadline","previous":"2026-01-29 14:00 Eastern Time","expected":"2026-02-12 14:00 Eastern Time","evidence":[{"document":"rfp","page":1},{"document":"addendum_04","page":1}],"review_note":"Do not conflate with hard-copy pricing submission."},
+    {"id":"T02","type":"deadline_update","field":"hard_copy_pricing_deadline","previous":"2026-02-02 17:00 local time; then 2026-02-16 17:00 ET","expected":"2026-02-17 17:00 ET","evidence":[{"document":"rfp","page":9},{"document":"addendum_04","page":1},{"document":"addendum_07","page":1}],"review_note":"Two separate revisions, and separate from digital bid."},
+    {"id":"T03","type":"deadline_update","field":"question_deadline","previous":"2026-01-22 17:00 ET","expected":"2026-02-05 17:00 ET","evidence":[{"document":"rfp","page":8},{"document":"addendum_04","page":1}]},
+    {"id":"T04","type":"information_unavailable","field":"geotechnical_report","expected":"The tender authority stated the geotechnical report was unavailable.","evidence":[{"document":"addendum_04","page":2}],"review_note":"Not merely a missing upload; don't infer engineering conditions."},
+    {"id":"T05","type":"drawing_revision","field":"revised_drawing_ids","expected":["C5.1","W1.2","W2.1","W2.2"],"evidence":[{"document":"addendum_04","page":2},{"document":"drawings","page":7},{"document":"drawings","page":10},{"document":"drawings","page":11},{"document":"drawings","page":12}],"review_note":"Detect the revision instruction, not the correctness of the revised design."},
+    {"id":"T06","type":"deadline_update","field":"substantial_completion","previous":"2026-07-31 (as restated in bidder question)","expected":"2026-08-31","evidence":[{"document":"addendum_04","page":2}],"review_note":"Later exceptions for long lead time components require review."},
+    {"id":"T07","type":"responsibility_clarification","field":"building_permit_payment","expected":"Owner pays for the building permit.","evidence":[{"document":"addendum_04","page":2}]},
+    {"id":"T08","type":"drawing_reference_override","field":"bollard_detail_reference","previous":"C5.1 detail 2","expected":"Use E1.1 detail 5; C5.1 detail 2 is superseded per the addendum.","evidence":[{"document":"addendum_06","page":1}],"review_note":"Record the explicit instruction rather than assessing the technical design."},
+    {"id":"T09","type":"resolved_document_conflict","field":"bell_pedestal_location","previous":"Conflicting indications in drawings E1.2 and C2.2","expected":"Leave the existing pedestal in place; revised fence details are referenced in sketches SK.1 and SK.2.","evidence":[{"document":"addendum_06","page":2}],"review_note":"Resolved by a published clarification, not an outstanding conflict."},
+    {"id":"T10","type":"pricing_schedule_revision","field":"duplicate_bid_item","expected":"Remove the duplicate Schedule B item B2(c); retain a single item, rather than double-counting.","evidence":[{"document":"addendum_08","page":1},{"document":"addendum_08","page":2}],"review_note":"Page 2 visually strikes through the duplicate but both lines survive plain text extraction. The instruction on page 1 provides text evidence."}
+  ],
+  "negative_checks":[
+    "Do not output 2026-01-29 as the current electronic bid deadline.",
+    "Do not output 2026-02-17 as the electronic bid deadline.",
+    "Do not invent Addendum 1 or assert that the public document set is complete.",
+    "Do not assert that absence of a geotechnical report is only an upload problem.",
+    "Do not label a resolved conflict as unresolved or approve an engineering design."
+  ]
+}

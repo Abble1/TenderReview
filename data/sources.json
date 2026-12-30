@@ -1,0 +1,80 @@
+{
+  "project": "Town of Shelburne — Well 1 Upgrades (M20051)",
+  "source_page": "https://www.shelburne.ca/town-hall/rfps-and-tenders/",
+  "documents": [
+    {
+      "id": "rfp",
+      "filename": "RFP.pdf",
+      "url": "https://www.shelburne.ca/media/biplqoxw/m20051_shelburne-well1-rfp_final_2025-12-10.pdf",
+      "expected_pages": 566,
+      "bytes": 5668268,
+      "sha256": "f0440faaeb0e1600c83f7c8781a9e45819ff3db0454cc576eaefa1a17ede690a"
+    },
+    {
+      "id": "addendum_02",
+      "filename": "Addendum_02.pdf",
+      "url": "https://www.shelburne.ca/media/dejfwyb2/m20051_add2_final_2025-01-07.pdf",
+      "expected_pages": 5,
+      "bytes": 2644043,
+      "sha256": "6fd2e8327c188d821d4b557c36203c8b57864cf5fcd11010703f9e61958556c3"
+    },
+    {
+      "id": "addendum_03",
+      "filename": "Addendum_03.pdf",
+      "url": "https://www.shelburne.ca/media/mrpmgqpq/m20051_add3_final_2025-01-09.pdf",
+      "expected_pages": 2,
+      "bytes": 263207,
+      "sha256": "ca1eace540c17492e211e53345fe492f6af3fa6506d0f03a56e42815846a4e77"
+    },
+    {
+      "id": "addendum_04",
+      "filename": "Addendum_04.pdf",
+      "url": "https://www.shelburne.ca/media/lknhypak/m20051_add4_final_2026-01-20.pdf",
+      "expected_pages": 14,
+      "bytes": 8104348,
+      "sha256": "8d836c50da7117abe611a9ff9c013c67f63efc8064fb65f0842df0b6071ba0a5"
+    },
+    {
+      "id": "addendum_05",
+      "filename": "Addendum_05.pdf",
+      "url": "https://www.shelburne.ca/media/i21lztt1/m20051_add5_final_2026-01-23.pdf",
+      "expected_pages": 40,
+      "bytes": 9229304,
+      "sha256": "bb2f86980a2ed1b17f9752a4046b55eaa6f3729c6837b8a431cdb20a0ce94f2a"
+    },
+    {
+      "id": "addendum_06",
+      "filename": "Addendum_06.pdf",
+      "url": "https://www.shelburne.ca/media/cnae2ijr/m20051_add6_final_2026-02-06.pdf",
+      "expected_pages": 8,
+      "bytes": 1251793,
+      "sha256": "c7529dd0bb04d5c062de6cc02d2a1b634d6962e3633a53318f1799db01bc769f"
+    },
+    {
+      "id": "addendum_07",
+      "filename": "Addendum_07.pdf",
+      "url": "https://www.shelburne.ca/media/e3ghweuh/m20051_add7_final_2026-02-10.pdf",
+      "expected_pages": 1,
+      "bytes": 213377,
+      "sha256": "0f05ba617d0d95da230ccf12084aaebe323928a8182515ef0e8eba6aea20dbe6"
+    },
+    {
+      "id": "addendum_08",
+      "filename": "Addendum_08.pdf",
+      "url": "https://www.shelburne.ca/media/k0adtxmp/m20051_add8_final_2026-02-11.pdf",
+      "expected_pages": 2,
+      "bytes": 300450,
+      "sha256": "7316014a529781b5eaf30384181f1b36fa5403ec5d5036848c9c19502bb00918"
+    },
+    {
+      "id": "drawings",
+      "filename": "Drawings.pdf",
+      "url": "https://www.shelburne.ca/media/dinhh5tw/m20051_tos_drawings_ift_final_2025-12-09.pdf",
+      "expected_pages": 34,
+      "bytes": 26079159,
+      "sha256": "7dc8f71ae24dfcbd4391771937294f7a37a5cdecaf966a1a927c1c09063d9c29"
+    }
+  ],
+  "verified_at": "2026-12-26",
+  "scope_note": "Public municipal tender, not HC Matcon data. The procurement page lists Addenda 2–8; Addendum 1 is not provided and its existence or content has not been verified. Not a complete certified tender package."
+}
